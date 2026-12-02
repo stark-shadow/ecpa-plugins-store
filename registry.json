@@ -466,6 +466,27 @@
       "install": {
         "type": "github-release"
       }
+    },
+    {
+      "id": "step-plan-oauth",
+      "name": "Step Plan OAuth",
+      "description": "Unofficial StepFun Step Plan provider with browser sign-in, account model discovery, streaming, and subscription credits. Windows amd64.",
+      "author": "wenbaolu6666-design",
+      "version": "0.1.0",
+      "repository": "https://github.com/wenbaolu6666-design/cpa-plugin-step-plan",
+      "logo": "https://avatars.githubusercontent.com/u/295666556?v=4",
+      "homepage": "https://github.com/wenbaolu6666-design/cpa-plugin-step-plan",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OAuth",
+        "Quota"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "阶跃星辰国内 Step Plan 浏览器授权接入，支持账号模型发现、流式响应和套餐积分查询，保留 step-plan/ 模型前缀。首版支持 Windows amd64。"
+        }
+      }
     }
   ]
 }
