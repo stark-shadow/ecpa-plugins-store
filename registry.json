@@ -470,11 +470,11 @@
     {
       "id": "step-plan-oauth",
       "name": "Step Plan OAuth",
-      "description": "Unofficial StepFun Step Plan provider with browser sign-in, account model discovery, streaming, and subscription credits. Windows amd64.",
+      "description": "Unofficial StepFun Step Plan provider for CLIProxyAPI: browser sign-in, account model discovery, streaming, and subscription credit queries. Public model IDs keep the step-plan/ prefix. Ships Windows, Linux, and macOS packages for amd64 and arm64.",
       "author": "wenbaolu6666-design",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "repository": "https://github.com/wenbaolu6666-design/cpa-plugin-step-plan",
-      "logo": "https://avatars.githubusercontent.com/u/295666556?v=4",
+      "logo": "https://avatars.githubusercontent.com/u/295666556?s=64&v=4",
       "homepage": "https://github.com/wenbaolu6666-design/cpa-plugin-step-plan",
       "license": "MIT",
       "tags": [
@@ -484,8 +484,11 @@
       ],
       "locales": {
         "zh-CN": {
-          "description": "阶跃星辰国内 Step Plan 浏览器授权接入，支持账号模型发现、流式响应和套餐积分查询，保留 step-plan/ 模型前缀。首版支持 Windows amd64。"
+          "description": "阶跃星辰国内 Step Plan 浏览器授权接入，支持账号模型发现、流式响应和套餐积分查询，保留 step-plan/ 模型前缀。提供 Windows、Linux、macOS 的 amd64 与 arm64 安装包。"
         }
+      },
+      "install": {
+        "type": "github-release"
       }
     }
   ]
