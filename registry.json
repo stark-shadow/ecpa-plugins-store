@@ -56,11 +56,11 @@
     {
       "id": "qwenwork",
       "name": "QWork OAuth",
-      "description": "Connects QwenWork to CLIProxyAPI via OAuth, with model access, streaming, quota tracking, and account management. Windows x64 only.",
+      "description": "Connects QwenWork to CLIProxyAPI via OAuth, with model access, streaming, quota tracking, and account management. Available for Windows, macOS, and Linux on x64 and ARM64.",
       "author": "wangxiaoshuai136",
-      "version": "0.1.0",
+      "version": "0.2.3",
       "repository": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
-      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/v0.1.0/assets/icon.png",
+      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/v0.2.3/assets/icon.png",
       "homepage": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
       "license": "MIT",
       "tags": [
@@ -71,7 +71,7 @@
       ],
       "locales": {
         "zh-CN": {
-          "description": "通过 OAuth 将千问办公接入 CLIProxyAPI，支持模型调用、流式响应、额度查询和账号管理。目前仅提供 Windows x64 安装包。"
+          "description": "通过 OAuth 将千问办公接入 CLIProxyAPI，支持模型调用、流式响应、额度查询和账号管理。提供 Windows、macOS 和 Linux 的 x64 与 ARM64 安装包。"
         }
       },
       "install": {
@@ -424,7 +424,7 @@
       "name": "Step2API",
       "description": "Connects StepFun AI Studio to CLIProxyAPI with streaming, tool calls, image input, an account pool, and one-click isolated-browser sign-in.",
       "author": "wenbaolu6666-design",
-      "version": "1.0.60",
+      "version": "1.0.68",
       "repository": "https://github.com/wenbaolu6666-design/cpa-plugin-step2api",
       "logo": "https://raw.githubusercontent.com/wenbaolu6666-design/cpa-plugin-step2api/main/assets/logo.png",
       "homepage": "https://github.com/wenbaolu6666-design/cpa-plugin-step2api",
@@ -446,8 +446,8 @@
       "id": "xiaoyiwork",
       "name": "Xiaoyi OAuth",
       "description": "Xiaoyi OAuth: sign in with a Huawei account (no XiaoyiWork desktop app needed), call Xiaoyi cloud models directly, and see AI points/plan quota. Windows only; PKCE OAuth + encrypted credential storage.",
-      "author": "WenPaul",
-      "version": "0.6.5",
+      "author": "wangxiaoshuai136",
+      "version": "0.6.18",
       "license": "MIT",
       "tags": [
         "Provider",
@@ -462,7 +462,7 @@
       },
       "repository": "https://github.com/wangxiaoshuai136/xiaoyi-oauth",
       "homepage": "https://github.com/wangxiaoshuai136/xiaoyi-oauth",
-      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/xiaoyi-oauth/v0.6.5/icon.png",
+      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/xiaoyi-oauth/v0.6.18/icon.png",
       "install": {
         "type": "github-release"
       }
