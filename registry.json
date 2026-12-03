@@ -58,9 +58,9 @@
       "name": "QWork OAuth",
       "description": "Connects QwenWork to CLIProxyAPI via OAuth, with model access, streaming, quota tracking, and account management. Available for Windows, macOS, and Linux on x64 and ARM64.",
       "author": "wangxiaoshuai136",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "repository": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
-      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/v0.2.3/assets/icon.png",
+      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/v0.2.4/assets/icon.png",
       "homepage": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
       "license": "MIT",
       "tags": [
@@ -83,9 +83,9 @@
       "name": "Doujie OAuth",
       "description": "Unofficial Doujie (doubao) provider for CLIProxyAPI: explicit domestic, Dola international QR sign-in entries plus Windows desktop session import. Adds model discovery, native Anthropic Messages, OpenAI Chat Completions and OpenAI Responses execution, 5h/7d quota windows and reset cards. Regions never switch automatically. Not affiliated with any commercial trademark.",
       "author": "wangxiaoshuai136",
-      "version": "0.2.9",
+      "version": "0.2.19",
       "repository": "https://github.com/wangxiaoshuai136/doujie-oauth",
-      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/doujie-oauth/main/assets/logo.png",
+      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/doujie-oauth/v0.2.19/assets/logo.png",
       "homepage": "https://github.com/wangxiaoshuai136/doujie-oauth",
       "license": "MIT",
       "tags": [
