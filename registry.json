@@ -472,7 +472,7 @@
       "name": "Step Plan OAuth",
       "description": "Unofficial StepFun Step Plan provider for CLIProxyAPI: browser sign-in, account model discovery, streaming, and subscription credit queries. Public model IDs keep the step-plan/ prefix. Ships Windows, Linux, and macOS packages for amd64 and arm64.",
       "author": "wenbaolu6666-design",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "repository": "https://github.com/wenbaolu6666-design/cpa-plugin-step-plan",
       "logo": "https://avatars.githubusercontent.com/u/295666556?s=64&v=4",
       "homepage": "https://github.com/wenbaolu6666-design/cpa-plugin-step-plan",
