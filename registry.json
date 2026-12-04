@@ -58,9 +58,9 @@
       "name": "QWork OAuth",
       "description": "Connects QwenWork to CLIProxyAPI via OAuth, with model access, streaming, quota tracking, and account management. Available for Windows, macOS, and Linux on x64 and ARM64.",
       "author": "wangxiaoshuai136",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "repository": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
-      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/v0.2.7/assets/icon.png",
+      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/main/assets/icon.png",
       "homepage": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
       "license": "MIT",
       "tags": [
@@ -83,9 +83,9 @@
       "name": "Doujie OAuth",
       "description": "Unofficial Doujie (doubao) provider for CLIProxyAPI: explicit domestic and Dola account sign-in entries, Windows desktop session import, native Anthropic Messages, OpenAI Chat Completions and OpenAI Responses execution, 5h/7d quota windows and reset cards. Ships macOS, Linux, and Windows builds (amd64 and arm64).",
       "author": "wangxiaoshuai136",
-      "version": "0.2.20",
+      "version": "0.2.21",
       "repository": "https://github.com/wangxiaoshuai136/doujie-oauth",
-      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/doujie-oauth/v0.2.20/assets/logo.png",
+      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/doujie-oauth/main/assets/logo.png",
       "homepage": "https://github.com/wangxiaoshuai136/doujie-oauth",
       "license": "MIT",
       "tags": [
@@ -97,10 +97,10 @@
       ],
       "locales": {
         "zh-CN": {
-          "description": "非官方豆姐（Doujie）提供商插件：新增 doubao provider，提供国内版、Dola 国际版两个独立扫码入口以及 Windows 桌面会话导入，支持模型发现、Anthropic Messages、OpenAI Chat Completions 与 Responses 原生执行，并展示真实 5h/7d 配额窗口与重置卡核销。地区不会自动切换；与相关公司及商标无隶属或背书关系。"
+          "description": "非官方豆姐（Doujie）提供商插件：提供国内版、Dola 国际版两个独立账号登录入口以及 Windows 桌面会话导入，支持模型发现、Anthropic Messages、OpenAI Chat Completions 与 Responses 原生执行，并展示真实 5h/7d 配额窗口与重置卡核销。提供 macOS、Linux 与 Windows 的 amd64 和 arm64 安装包。"
         },
         "zh-TW": {
-          "description": "非官方豆姐（Doujie）提供者外掛：新增 doubao provider，提供國內版與 Dola 國際版兩個獨立掃碼入口，以及 Windows 桌面工作階段匯入，支援模型探索、Anthropic Messages、OpenAI Chat Completions 與 Responses 原生執行，並顯示真實 5h/7d 配額視窗與重置卡。地區不會自動切換；與相關公司及商標無隸屬或背書關係。"
+          "description": "非官方豆姐（Doujie）提供者外掛：提供國內版與 Dola 國際版兩個獨立帳號登入入口，以及 Windows 桌面工作階段匯入，支援模型探索、Anthropic Messages、OpenAI Chat Completions 與 Responses 原生執行，並顯示真實 5h/7d 配額視窗與重置卡。提供 macOS、Linux 與 Windows 的 amd64 和 arm64 安裝包。"
         }
       },
       "install": {
@@ -424,7 +424,7 @@
       "name": "Step2API",
       "description": "Connects StepFun AI Studio to CLIProxyAPI with streaming, tool calls, image input, an account pool, and one-click isolated-browser sign-in.",
       "author": "wenbaolu6666-design",
-      "version": "1.0.68",
+      "version": "1.0.69",
       "repository": "https://github.com/wenbaolu6666-design/cpa-plugin-step2api",
       "logo": "https://raw.githubusercontent.com/wenbaolu6666-design/cpa-plugin-step2api/main/assets/logo.png",
       "homepage": "https://github.com/wenbaolu6666-design/cpa-plugin-step2api",
@@ -447,7 +447,7 @@
       "name": "Xiaoyi OAuth",
       "description": "Sign in with a Huawei account and use Xiaoyi cloud models directly in CLIProxyAPI. Shows AI points and plan quota, supports streaming and tool calls, and ships macOS, Linux, and Windows builds (amd64 and arm64).",
       "author": "wangxiaoshuai136",
-      "version": "0.6.20",
+      "version": "0.6.21",
       "license": "MIT",
       "tags": [
         "Provider",
@@ -462,7 +462,7 @@
       },
       "repository": "https://github.com/wangxiaoshuai136/xiaoyi-oauth",
       "homepage": "https://github.com/wangxiaoshuai136/xiaoyi-oauth",
-      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/xiaoyi-oauth/v0.6.20/icon.png",
+      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/xiaoyi-oauth/main/icon.png",
       "install": {
         "type": "github-release"
       }
