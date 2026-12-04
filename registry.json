@@ -56,11 +56,11 @@
     {
       "id": "qwenwork",
       "name": "QWork OAuth",
-      "description": "Connects QwenWork to CLIProxyAPI via OAuth, with model access, streaming, quota tracking, and account management. Windows x64 only.",
+      "description": "Connects QwenWork to CLIProxyAPI via OAuth, with model access, streaming, quota tracking, and account management. Available for Windows, macOS, and Linux on x64 and ARM64.",
       "author": "wangxiaoshuai136",
-      "version": "0.1.0",
+      "version": "0.2.8",
       "repository": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
-      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/v0.1.0/assets/icon.png",
+      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/main/assets/icon.png",
       "homepage": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
       "license": "MIT",
       "tags": [
@@ -71,7 +71,7 @@
       ],
       "locales": {
         "zh-CN": {
-          "description": "通过 OAuth 将千问办公接入 CLIProxyAPI，支持模型调用、流式响应、额度查询和账号管理。目前仅提供 Windows x64 安装包。"
+          "description": "通过 OAuth 将千问办公接入 CLIProxyAPI，支持模型调用、流式响应、额度查询和账号管理。提供 Windows、macOS 和 Linux 的 x64 与 ARM64 安装包。"
         }
       },
       "install": {
@@ -81,9 +81,9 @@
     {
       "id": "doujie-oauth",
       "name": "Doujie OAuth",
-      "description": "Unofficial Doujie (doubao) provider for CLIProxyAPI: explicit domestic, Dola international QR sign-in entries plus Windows desktop session import. Adds model discovery, native Anthropic Messages, OpenAI Chat Completions and OpenAI Responses execution, 5h/7d quota windows and reset cards. Regions never switch automatically. Not affiliated with any commercial trademark.",
+      "description": "Unofficial Doujie (doubao) provider for CLIProxyAPI: explicit domestic and Dola account sign-in entries, Windows desktop session import, native Anthropic Messages, OpenAI Chat Completions and OpenAI Responses execution, 5h/7d quota windows and reset cards. Ships macOS, Linux, and Windows builds (amd64 and arm64).",
       "author": "wangxiaoshuai136",
-      "version": "0.2.9",
+      "version": "0.2.21",
       "repository": "https://github.com/wangxiaoshuai136/doujie-oauth",
       "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/doujie-oauth/main/assets/logo.png",
       "homepage": "https://github.com/wangxiaoshuai136/doujie-oauth",
@@ -97,10 +97,10 @@
       ],
       "locales": {
         "zh-CN": {
-          "description": "非官方豆姐（Doujie）提供商插件：新增 doubao provider，提供国内版、Dola 国际版两个独立扫码入口以及 Windows 桌面会话导入，支持模型发现、Anthropic Messages、OpenAI Chat Completions 与 Responses 原生执行，并展示真实 5h/7d 配额窗口与重置卡核销。地区不会自动切换；与相关公司及商标无隶属或背书关系。"
+          "description": "非官方豆姐（Doujie）提供商插件：提供国内版、Dola 国际版两个独立账号登录入口以及 Windows 桌面会话导入，支持模型发现、Anthropic Messages、OpenAI Chat Completions 与 Responses 原生执行，并展示真实 5h/7d 配额窗口与重置卡核销。提供 macOS、Linux 与 Windows 的 amd64 和 arm64 安装包。"
         },
         "zh-TW": {
-          "description": "非官方豆姐（Doujie）提供者外掛：新增 doubao provider，提供國內版與 Dola 國際版兩個獨立掃碼入口，以及 Windows 桌面工作階段匯入，支援模型探索、Anthropic Messages、OpenAI Chat Completions 與 Responses 原生執行，並顯示真實 5h/7d 配額視窗與重置卡。地區不會自動切換；與相關公司及商標無隸屬或背書關係。"
+          "description": "非官方豆姐（Doujie）提供者外掛：提供國內版與 Dola 國際版兩個獨立帳號登入入口，以及 Windows 桌面工作階段匯入，支援模型探索、Anthropic Messages、OpenAI Chat Completions 與 Responses 原生執行，並顯示真實 5h/7d 配額視窗與重置卡。提供 macOS、Linux 與 Windows 的 amd64 和 arm64 安裝包。"
         }
       },
       "install": {
@@ -424,7 +424,7 @@
       "name": "Step2API",
       "description": "Connects StepFun AI Studio to CLIProxyAPI with streaming, tool calls, image input, an account pool, and one-click isolated-browser sign-in.",
       "author": "wenbaolu6666-design",
-      "version": "1.0.60",
+      "version": "1.0.69",
       "repository": "https://github.com/wenbaolu6666-design/cpa-plugin-step2api",
       "logo": "https://raw.githubusercontent.com/wenbaolu6666-design/cpa-plugin-step2api/main/assets/logo.png",
       "homepage": "https://github.com/wenbaolu6666-design/cpa-plugin-step2api",
@@ -445,24 +445,24 @@
     {
       "id": "xiaoyiwork",
       "name": "Xiaoyi OAuth",
-      "description": "Xiaoyi OAuth: sign in with a Huawei account (no XiaoyiWork desktop app needed), call Xiaoyi cloud models directly, and see AI points/plan quota. Windows only; PKCE OAuth + encrypted credential storage.",
-      "author": "WenPaul",
-      "version": "0.6.5",
+      "description": "Sign in with a Huawei account and use Xiaoyi cloud models directly in CLIProxyAPI. Shows AI points and plan quota, supports streaming and tool calls, and ships macOS, Linux, and Windows builds (amd64 and arm64).",
+      "author": "wangxiaoshuai136",
+      "version": "0.6.21",
       "license": "MIT",
       "tags": [
         "Provider",
         "Executor",
-        "Local",
+        "OAuth",
         "XiaoyiWork"
       ],
       "locales": {
         "zh-CN": {
-          "description": "直接用华为账号登录（无需安装小艺Work），直连小艺云端模型接口；显示 AI 积分/会员额度，自动续期，重写标准 OpenAI 流式分帧与 [DONE]，合并工具调用，支持 low/medium/high 思考档位。 当前仅提供 Windows x64 安装包。"
+          "description": "直接用华为账号登录（无需安装小艺Work），直连小艺云端模型接口；显示 AI 积分/会员额度，自动续期，重写标准 OpenAI 流式分帧与 [DONE]，合并工具调用，支持 low/medium/high 思考档位；提供 macOS、Linux 与 Windows 的 amd64 和 arm64 安装包。"
         }
       },
       "repository": "https://github.com/wangxiaoshuai136/xiaoyi-oauth",
       "homepage": "https://github.com/wangxiaoshuai136/xiaoyi-oauth",
-      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/xiaoyi-oauth/v0.6.5/icon.png",
+      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/xiaoyi-oauth/main/icon.png",
       "install": {
         "type": "github-release"
       }
