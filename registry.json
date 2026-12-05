@@ -466,6 +466,28 @@
       "install": {
         "type": "github-release"
       }
+    },
+    {
+      "id": "omc-qwenwork-alias-router",
+      "name": "OMC QwenWork Alias Router",
+      "description": "Publishes client-prefixed QwenWork model aliases and routes them directly to the existing QwenWork OAuth provider through CPA model routing.",
+      "author": "Neriah-Ado",
+      "version": "0.1.1",
+      "repository": "https://github.com/Neriah-Ado/omc-qwenwork-alias-router",
+      "logo": "https://avatars.githubusercontent.com/u/62060713?s=64&v=4",
+      "homepage": "https://github.com/Neriah-Ado/omc-qwenwork-alias-router",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Alias",
+        "QwenWork",
+        "OMC"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "为 QwenWork 模型生成带客户端前缀的稳定别名，并通过 CPA 模型路由直接转发到现有 QwenWork OAuth provider。"
+        }
+      }
     }
   ]
 }
