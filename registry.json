@@ -54,13 +54,13 @@
       }
     },
     {
-      "id": "qwenwork",
-      "name": "QWork OAuth",
-      "description": "Connects QwenWork to CLIProxyAPI via OAuth, with model access, streaming, quota tracking, and account management. Windows x64 only.",
+      "id": "qwork-oauth",
+      "name": "QWenwork OAuth",
+      "description": "Connects QwenWork to CLIProxyAPI via OAuth, with model access, streaming, quota tracking, and account management. Available for Windows, macOS, and Linux on amd64 and arm64.",
       "author": "wangxiaoshuai136",
-      "version": "0.1.0",
+      "version": "0.2.12",
       "repository": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
-      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/v0.1.0/assets/icon.png",
+      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/cpa-plugin-qwork-oauth/main/assets/icon.png",
       "homepage": "https://github.com/wangxiaoshuai136/cpa-plugin-qwork-oauth",
       "license": "MIT",
       "tags": [
@@ -71,7 +71,7 @@
       ],
       "locales": {
         "zh-CN": {
-          "description": "通过 OAuth 将千问办公接入 CLIProxyAPI，支持模型调用、流式响应、额度查询和账号管理。目前仅提供 Windows x64 安装包。"
+          "description": "通过 OAuth 将千问办公接入 CLIProxyAPI，支持模型调用、流式响应、额度查询和账号管理。提供 Windows、macOS 和 Linux 的 amd64 与 arm64 安装包。"
         }
       },
       "install": {
@@ -420,11 +420,11 @@
       }
     },
     {
-      "id": "step2api",
-      "name": "Step2API",
+      "id": "step-studio-oauth",
+      "name": "Step Studio OAuth",
       "description": "Connects StepFun AI Studio to CLIProxyAPI with streaming, tool calls, image input, an account pool, and one-click isolated-browser sign-in.",
       "author": "wenbaolu6666-design",
-      "version": "1.0.60",
+      "version": "1.0.78",
       "repository": "https://github.com/wenbaolu6666-design/cpa-plugin-step2api",
       "logo": "https://raw.githubusercontent.com/wenbaolu6666-design/cpa-plugin-step2api/main/assets/logo.png",
       "homepage": "https://github.com/wenbaolu6666-design/cpa-plugin-step2api",
@@ -443,26 +443,46 @@
       }
     },
     {
-      "id": "xiaoyiwork",
+      "id": "xiaoyiwork-oauth",
       "name": "Xiaoyi OAuth",
-      "description": "Xiaoyi OAuth: sign in with a Huawei account (no XiaoyiWork desktop app needed), call Xiaoyi cloud models directly, and see AI points/plan quota. Windows only; PKCE OAuth + encrypted credential storage.",
-      "author": "WenPaul",
-      "version": "0.6.5",
+      "description": "Sign in with a Huawei account and use Xiaoyi cloud models directly in CLIProxyAPI. Shows AI points and plan quota, supports streaming and tool calls, and ships macOS, Linux, and Windows builds (amd64 and arm64).",
+      "author": "wangxiaoshuai136",
+      "version": "0.6.24",
       "license": "MIT",
       "tags": [
         "Provider",
         "Executor",
-        "Local",
+        "OAuth",
         "XiaoyiWork"
       ],
       "locales": {
         "zh-CN": {
-          "description": "直接用华为账号登录（无需安装小艺Work），直连小艺云端模型接口；显示 AI 积分/会员额度，自动续期，重写标准 OpenAI 流式分帧与 [DONE]，合并工具调用，支持 low/medium/high 思考档位。 当前仅提供 Windows x64 安装包。"
+          "description": "直接用华为账号登录（无需安装小艺 Work），直连小艺云端模型接口；显示 AI 积分与会员额度，支持流式响应和工具调用。提供 macOS、Linux 与 Windows 的 amd64 和 arm64 安装包。"
         }
       },
       "repository": "https://github.com/wangxiaoshuai136/xiaoyi-oauth",
       "homepage": "https://github.com/wangxiaoshuai136/xiaoyi-oauth",
-      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/xiaoyi-oauth/v0.6.5/icon.png",
+      "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/xiaoyi-oauth/main/icon.png",
+      "install": {
+        "type": "github-release"
+      }
+    },
+    {
+      "id": "step-oauth",
+      "name": "Step OAuth",
+      "description": "Unofficial StepFun Step Plan provider for CLIProxyAPI with browser sign-in, account model discovery, streaming, subscription credits, and StepThesis research quota. Ships Windows, Linux, and macOS builds for amd64 and arm64.",
+      "author": "wenbaolu6666-design",
+      "version": "0.1.24",
+      "repository": "https://github.com/wenbaolu6666-design/cpa-plugin-step-plan",
+      "logo": "https://raw.githubusercontent.com/wenbaolu6666-design/cpa-plugin-step-plan/main/assets/logo.svg",
+      "homepage": "https://github.com/wenbaolu6666-design/cpa-plugin-step-plan",
+      "license": "MIT",
+      "tags": ["Provider", "OAuth", "Quota"],
+      "locales": {
+        "zh-CN": {
+          "description": "阶跃星辰 Step Plan 的 CLIProxyAPI 插件，支持浏览器授权、按账号发现模型、流式调用和订阅与 StepThesis 科研额度查询。提供 Windows、Linux 和 macOS 的 amd64 与 arm64 安装包。"
+        }
+      },
       "install": {
         "type": "github-release"
       }
