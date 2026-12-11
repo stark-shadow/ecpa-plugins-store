@@ -81,9 +81,9 @@
     {
       "id": "doujie-oauth",
       "name": "Doujie OAuth",
-      "description": "Unofficial Doujie (doubao) provider for CLIProxyAPI: explicit domestic, Dola international QR sign-in entries plus Windows desktop session import. Adds model discovery, native Anthropic Messages, OpenAI Chat Completions and OpenAI Responses execution, 5h/7d quota windows and reset cards. Regions never switch automatically. Not affiliated with any commercial trademark.",
+      "description": "Unofficial Doujie (doubao) provider for CLIProxyAPI: separate domestic and Dola sign-in entries, Windows desktop session import, model discovery, native Anthropic Messages, OpenAI Chat Completions and Responses, and 5h/7d quota windows. Ships macOS, Linux, and Windows builds (amd64 and arm64). Regions never switch automatically. Not affiliated with any commercial trademark.",
       "author": "wangxiaoshuai136",
-      "version": "0.2.9",
+      "version": "0.2.22",
       "repository": "https://github.com/wangxiaoshuai136/doujie-oauth",
       "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/doujie-oauth/main/assets/logo.png",
       "homepage": "https://github.com/wangxiaoshuai136/doujie-oauth",
@@ -97,10 +97,10 @@
       ],
       "locales": {
         "zh-CN": {
-          "description": "非官方豆姐（Doujie）提供商插件：新增 doubao provider，提供国内版、Dola 国际版两个独立扫码入口以及 Windows 桌面会话导入，支持模型发现、Anthropic Messages、OpenAI Chat Completions 与 Responses 原生执行，并展示真实 5h/7d 配额窗口与重置卡核销。地区不会自动切换；与相关公司及商标无隶属或背书关系。"
+          "description": "非官方豆姐（Doujie）提供商插件，提供国内版、Dola 国际版两个独立登录入口和 Windows 桌面会话导入，支持模型发现、Anthropic Messages、OpenAI Chat Completions 与 Responses 原生执行，展示 5h/7d 配额窗口和重置卡。提供 macOS、Linux、Windows 的 amd64 与 arm64 安装包。地区不会自动切换；与相关公司及商标无隶属或背书关系。"
         },
         "zh-TW": {
-          "description": "非官方豆姐（Doujie）提供者外掛：新增 doubao provider，提供國內版與 Dola 國際版兩個獨立掃碼入口，以及 Windows 桌面工作階段匯入，支援模型探索、Anthropic Messages、OpenAI Chat Completions 與 Responses 原生執行，並顯示真實 5h/7d 配額視窗與重置卡。地區不會自動切換；與相關公司及商標無隸屬或背書關係。"
+          "description": "非官方豆姐（Doujie）提供者外掛，提供國內版、Dola 國際版兩個獨立登入入口與 Windows 桌面工作階段匯入，支援模型探索、Anthropic Messages、OpenAI Chat Completions 與 Responses 原生執行，顯示 5h/7d 配額視窗與重置卡。提供 macOS、Linux、Windows 的 amd64 與 arm64 安裝包。地區不會自動切換；與相關公司及商標無隸屬或背書關係。"
         }
       },
       "install": {
@@ -470,7 +470,7 @@
     {
       "id": "step-oauth",
       "name": "Step OAuth",
-      "description": "Unofficial StepFun Step Plan provider for CLIProxyAPI with browser sign-in, account model discovery, streaming, subscription credits, and StepThesis research quota. Ships Windows, Linux, and macOS builds for amd64 and arm64.",
+      "description": "Unofficial StepFun Step Plan provider for CLIProxyAPI with browser sign-in, model discovery, streaming, campaign-first credits and peak queueing, automatic fallback, and subscription, balance, and StepThesis quota. Public model IDs use the step-plan/ prefix. Ships Windows, Linux, and macOS builds for amd64 and arm64.",
       "author": "wenbaolu6666-design",
       "version": "0.1.24",
       "repository": "https://github.com/wenbaolu6666-design/cpa-plugin-step-plan",
@@ -480,7 +480,7 @@
       "tags": ["Provider", "OAuth", "Quota"],
       "locales": {
         "zh-CN": {
-          "description": "阶跃星辰 Step Plan 的 CLIProxyAPI 插件，支持浏览器授权、按账号发现模型、流式调用和订阅与 StepThesis 科研额度查询。提供 Windows、Linux 和 macOS 的 amd64 与 arm64 安装包。"
+          "description": "阶跃星辰 Step Plan 的 CLIProxyAPI 插件，支持浏览器授权、按账号发现模型、流式响应、活动额度优先抵扣与高峰排队，额度耗尽或到期时可回退常规套餐。支持订阅、余额与 StepThesis 科研额度查询，模型前缀为 step-plan/。提供 Windows、Linux 和 macOS 的 amd64 与 arm64 安装包。"
         }
       },
       "install": {
