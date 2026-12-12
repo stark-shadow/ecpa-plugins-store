@@ -83,7 +83,7 @@
       "name": "Doujie OAuth",
       "description": "Unofficial Doujie (doubao) provider for CLIProxyAPI: separate domestic and Dola sign-in entries, Windows desktop session import, model discovery, native Anthropic Messages, OpenAI Chat Completions and Responses, and 5h/7d quota windows. Ships macOS, Linux, and Windows builds (amd64 and arm64). Regions never switch automatically. Not affiliated with any commercial trademark.",
       "author": "wangxiaoshuai136",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "repository": "https://github.com/wangxiaoshuai136/doujie-oauth",
       "logo": "https://raw.githubusercontent.com/wangxiaoshuai136/doujie-oauth/main/assets/logo.png",
       "homepage": "https://github.com/wangxiaoshuai136/doujie-oauth",
